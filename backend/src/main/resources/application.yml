@@ -1,0 +1,32 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: techblog-backend
+
+  datasource:
+    driver-class-name: dm.jdbc.driver.DmDriver
+    url: jdbc:dm://localhost:5236?serverTimezone=UTC&useUnicode=true&characterEncoding=utf8
+    username: SYSDBA
+    password: 123456
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    # 添加方言配置（达梦数据库与Oracle兼容，使用Oracle方言）
+    database-platform: org.hibernate.dialect.Oracle12cDialect
+
+# CORS配置
+cors:
+  allowed-origins: http://localhost:5173,http://localhost:3000
+  allowed-methods: GET,POST,PUT,DELETE,OPTIONS
+  allowed-headers: "*"
+  allow-credentials: true

@@ -1,0 +1,23 @@
+services:
+  dm8:
+    image: xuxuclassmate/dameng:latest
+    container_name: dm8
+    ports:
+      - "5236:5236"
+    volumes:
+      - dm8_data:/opt/dm8/data
+      - ./init-database.sql:/opt/dm8/data/init-database.sql
+    environment:
+      - DM_DATABASE=techblog
+      - DM_INIT_PASSWORD=SYSDBA
+      - DM_INIT_PORT=5236
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/dm8/bin/disql SYSDBA/SYSDBA@localhost:5236 -S -e 'select 1' || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+volumes:
+  dm8_data:
+    driver: local

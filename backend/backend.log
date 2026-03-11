@@ -1,0 +1,267 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/D:/apache-maven-3.9.11/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.techblog:techblog-backend >--------------------
+[INFO] Building techblog-backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.0:run (default-cli) > test-compile @ techblog-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ techblog-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ techblog-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 16 source files with javac [debug release 21] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/CategoryService.java:[26,53] 找不到符号
+  符号:   方法 getName()
+  位置: 类型为com.techblog.backend.entity.Category的变量 category
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/CategoryService.java:[36,41] 找不到符号
+  符号:   方法 getName()
+  位置: 类型为com.techblog.backend.entity.Category的变量 categoryDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/CommentService.java:[33,41] 找不到符号
+  符号:   方法 getAuthor()
+  位置: 类型为com.techblog.backend.entity.Comment的变量 commentDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/CommentService.java:[34,42] 找不到符号
+  符号:   方法 getContent()
+  位置: 类型为com.techblog.backend.entity.Comment的变量 commentDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[27,24] 找不到符号
+  符号:   方法 getCategory()
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[28,48] 找不到符号
+  符号:   方法 getCategory()
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[36,39] 找不到符号
+  符号:   方法 getCategory()
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[37,44] 找不到符号
+  符号:   方法 getCategory()
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[50,40] 找不到符号
+  符号:   方法 getTitle()
+  位置: 类型为com.techblog.backend.entity.Article的变量 articleDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[51,42] 找不到符号
+  符号:   方法 getContent()
+  位置: 类型为com.techblog.backend.entity.Article的变量 articleDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[52,43] 找不到符号
+  符号:   方法 getCategory()
+  位置: 类型为com.techblog.backend.entity.Article的变量 articleDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[69,24] 找不到符号
+  符号:   方法 getCategory()
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[70,48] 找不到符号
+  符号:   方法 getCategory()
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[80,24] 找不到符号
+  符号:   方法 getCategory()
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[81,48] 找不到符号
+  符号:   方法 getCategory()
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[120,16] 找不到符号
+  符号:   方法 setTitle(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[121,16] 找不到符号
+  符号:   方法 setContent(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[126,20] 找不到符号
+  符号:   方法 setCategory(com.techblog.backend.entity.Category)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[29,25] 找不到符号
+  符号:   方法 setName(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Category的变量 techCategory
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[34,25] 找不到符号
+  符号:   方法 setName(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Category的变量 lifeCategory
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[39,26] 找不到符号
+  符号:   方法 setName(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Category的变量 studyCategory
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[44,32] 找不到符号
+  符号:   方法 setName(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Category的变量 programmingCategory
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[49,29] 找不到符号
+  符号:   方法 setName(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Category的变量 databaseCategory
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[57,21] 找不到符号
+  符号:   方法 setTitle(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article1
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[58,21] 找不到符号
+  符号:   方法 setContent(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article1
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[59,21] 找不到符号
+  符号:   方法 setCategory(com.techblog.backend.entity.Category)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article1
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[63,21] 找不到符号
+  符号:   方法 setTitle(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article2
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[64,21] 找不到符号
+  符号:   方法 setContent(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article2
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[65,21] 找不到符号
+  符号:   方法 setCategory(com.techblog.backend.entity.Category)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article2
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[69,21] 找不到符号
+  符号:   方法 setTitle(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article3
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[70,21] 找不到符号
+  符号:   方法 setContent(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article3
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[71,21] 找不到符号
+  符号:   方法 setCategory(com.techblog.backend.entity.Category)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article3
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[75,21] 找不到符号
+  符号:   方法 setTitle(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article4
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[76,21] 找不到符号
+  符号:   方法 setContent(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article4
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[77,21] 找不到符号
+  符号:   方法 setCategory(com.techblog.backend.entity.Category)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article4
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[81,21] 找不到符号
+  符号:   方法 setTitle(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article5
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[82,21] 找不到符号
+  符号:   方法 setContent(java.lang.String)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article5
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[83,21] 找不到符号
+  符号:   方法 setCategory(com.techblog.backend.entity.Category)
+  位置: 类型为com.techblog.backend.entity.Article的变量 article5
+[INFO] 38 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.374 s
+[INFO] Finished at: 2026-03-09T22:48:55+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project techblog-backend: Compilation failure: Compilation failure: 
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/CategoryService.java:[26,53] 找不到符号
+[ERROR]   符号:   方法 getName()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Category的变量 category
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/CategoryService.java:[36,41] 找不到符号
+[ERROR]   符号:   方法 getName()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Category的变量 categoryDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/CommentService.java:[33,41] 找不到符号
+[ERROR]   符号:   方法 getAuthor()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Comment的变量 commentDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/CommentService.java:[34,42] 找不到符号
+[ERROR]   符号:   方法 getContent()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Comment的变量 commentDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[27,24] 找不到符号
+[ERROR]   符号:   方法 getCategory()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[28,48] 找不到符号
+[ERROR]   符号:   方法 getCategory()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[36,39] 找不到符号
+[ERROR]   符号:   方法 getCategory()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[37,44] 找不到符号
+[ERROR]   符号:   方法 getCategory()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[50,40] 找不到符号
+[ERROR]   符号:   方法 getTitle()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 articleDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[51,42] 找不到符号
+[ERROR]   符号:   方法 getContent()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 articleDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[52,43] 找不到符号
+[ERROR]   符号:   方法 getCategory()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 articleDetails
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[69,24] 找不到符号
+[ERROR]   符号:   方法 getCategory()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[70,48] 找不到符号
+[ERROR]   符号:   方法 getCategory()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[80,24] 找不到符号
+[ERROR]   符号:   方法 getCategory()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[81,48] 找不到符号
+[ERROR]   符号:   方法 getCategory()
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[120,16] 找不到符号
+[ERROR]   符号:   方法 setTitle(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[121,16] 找不到符号
+[ERROR]   符号:   方法 setContent(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/service/ArticleService.java:[126,20] 找不到符号
+[ERROR]   符号:   方法 setCategory(com.techblog.backend.entity.Category)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[29,25] 找不到符号
+[ERROR]   符号:   方法 setName(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Category的变量 techCategory
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[34,25] 找不到符号
+[ERROR]   符号:   方法 setName(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Category的变量 lifeCategory
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[39,26] 找不到符号
+[ERROR]   符号:   方法 setName(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Category的变量 studyCategory
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[44,32] 找不到符号
+[ERROR]   符号:   方法 setName(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Category的变量 programmingCategory
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[49,29] 找不到符号
+[ERROR]   符号:   方法 setName(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Category的变量 databaseCategory
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[57,21] 找不到符号
+[ERROR]   符号:   方法 setTitle(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article1
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[58,21] 找不到符号
+[ERROR]   符号:   方法 setContent(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article1
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[59,21] 找不到符号
+[ERROR]   符号:   方法 setCategory(com.techblog.backend.entity.Category)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article1
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[63,21] 找不到符号
+[ERROR]   符号:   方法 setTitle(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article2
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[64,21] 找不到符号
+[ERROR]   符号:   方法 setContent(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article2
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[65,21] 找不到符号
+[ERROR]   符号:   方法 setCategory(com.techblog.backend.entity.Category)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article2
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[69,21] 找不到符号
+[ERROR]   符号:   方法 setTitle(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article3
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[70,21] 找不到符号
+[ERROR]   符号:   方法 setContent(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article3
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[71,21] 找不到符号
+[ERROR]   符号:   方法 setCategory(com.techblog.backend.entity.Category)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article3
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[75,21] 找不到符号
+[ERROR]   符号:   方法 setTitle(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article4
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[76,21] 找不到符号
+[ERROR]   符号:   方法 setContent(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article4
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[77,21] 找不到符号
+[ERROR]   符号:   方法 setCategory(com.techblog.backend.entity.Category)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article4
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[81,21] 找不到符号
+[ERROR]   符号:   方法 setTitle(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article5
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[82,21] 找不到符号
+[ERROR]   符号:   方法 setContent(java.lang.String)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article5
+[ERROR] /d:/CodeBuddy/techblog/backend/src/main/java/com/techblog/backend/controller/DataInitController.java:[83,21] 找不到符号
+[ERROR]   符号:   方法 setCategory(com.techblog.backend.entity.Category)
+[ERROR]   位置: 类型为com.techblog.backend.entity.Article的变量 article5
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

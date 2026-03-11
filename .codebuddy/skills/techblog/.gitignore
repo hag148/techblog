@@ -1,0 +1,18 @@
+# 临时文件
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE文件
+.vscode/
+.idea/
+*.iml
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 脚本执行权限
+scripts/*.sh

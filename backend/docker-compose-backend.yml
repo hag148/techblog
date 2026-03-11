@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  techblog-backend:
+    build: .
+    container_name: techblog-backend
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:dm://dm8:5236
+      - SPRING_DATASOURCE_USERNAME=SYSDBA
+      - SPRING_DATASOURCE_PASSWORD=SYSDBA
+    depends_on:
+      dm8:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - techblog-network
+
+networks:
+  techblog-network:
+    driver: bridge
